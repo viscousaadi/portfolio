@@ -1,0 +1,81 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: 'Josefin Sans', sans-serif;
+    font-weight: 400;
+    /* Supports 100 to 700 */
+    font-style: normal;
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 8px;
+    border: 1px solid white;
+    border-radius: 20px;
+    margin: 2vh 8vh 2vh 8vh;
+
+}
+#logo{
+    padding: 3px;
+    border: 1px solid white;
+    border-radius: 5px;
+    height: 20px;
+    width: 30px;
+}
+.logo-name{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+header h4{
+    color: #C9C9D1;
+}
+header h3{
+    color: white;
+}
+header a{
+    text-decoration: none;
+}
+#lines3{
+    display: none;
+    width: 30px;
+}
+#contact{
+    /* background-color: #7c5cff; */
+    font-size: 16px;
+    padding: 6px;
+    border: 1px solid #7c5cff;
+    border-radius: 20px;
+}
+#contact:hover{
+    background-color: #7c5cff;
+    padding: 7px;
+    
+}
+
+header h4:hover{
+    color: white;
+}
+
+
+
+
+
+
+@media (max-width : 800px) {
+    #lines3{
+        display: block;
+    }
+    header h4{
+        display: none;
+    }
+    header{
+        margin: 2vh 5vh 2vh 5vh;
+    }
+}
