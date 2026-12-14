@@ -1,16 +1,22 @@
-*{
+* {
     padding: 0;
     margin: 0;
 }
+html { scroll-behavior: smooth; }
 
 body {
-    background-color: black;
+    /* background-color: black; */
+    background: linear-gradient(145deg, #000000 11%, #0f172a 50%, #1d4ed8 89%);
+    background-repeat: no-repeat;
+    min-height: 100vh;
+
     color: white;
     font-family: 'Josefin Sans', sans-serif;
     font-weight: 400;
     /* Supports 100 to 700 */
     font-style: normal;
 }
+
 header {
     display: flex;
     align-items: center;
@@ -21,61 +27,197 @@ header {
     margin: 2vh 8vh 2vh 8vh;
 
 }
-#logo{
+
+#logo {
     padding: 3px;
     border: 1px solid white;
     border-radius: 5px;
     height: 20px;
     width: 30px;
 }
-.logo-name{
+
+.logo-name {
     display: flex;
     align-items: center;
     gap: 10px;
 }
-header h4{
+
+header h4 {
     color: #C9C9D1;
 }
-header h3{
+
+header h3 {
     color: white;
 }
-header a{
+
+header a {
     text-decoration: none;
 }
-#lines3{
+
+#lines3 {
     display: none;
     width: 30px;
 }
-#contact{
+
+#contact {
     /* background-color: #7c5cff; */
     font-size: 16px;
     padding: 6px;
     border: 1px solid #7c5cff;
     border-radius: 20px;
 }
-#contact:hover{
+
+#contact:hover {
     background-color: #7c5cff;
     padding: 7px;
-    
+
 }
 
-header h4:hover{
+header h4:hover {
     color: white;
 }
 
+.top {
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+}
 
+.profilecard {
+    /* height: 37vh; */
+    /* width: 20vw; */
+    margin: 18px;
+    overflow: hidden;
+    /* min-height: 100vh; */
+    /* background: linear-gradient(90deg, #08d6f2 0%, #09f6f0 50%, #0df6cf 100%) */
 
+    /* display: flex; */
+}
 
+.profilecard img {
+    height: 37vh;
+    width: 20vw;
+    object-fit: contain;
 
+}
+
+.profilecard h1 {
+    margin: 8px 8px 8px 4.5vw;
+    font-family: 'Space Grotesk', sans-serif;
+    line-height: 1.5;
+}
+
+.profilecard h1:nth-child(2) {
+    color: #1a87fa;
+    color: linear-gradient(135deg, #1a87fa 0%, #267bf7 50%, #3751f8 100%);
+    font-size: 72px;
+}
+
+.rightprofile {
+    background: linear-gradient(135deg, #2D46B9, #509BF5, #9BF0E1);
+    width: 30vw;
+    height: 60vh;
+    border-radius: 14px;
+    padding: 8px;
+    margin: 6vh 10vh 6vh 10vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.5;
+}
+/* education */
+#education {
+    min-height: 100vh;
+    padding: 4vh;
+}
+
+.txt1{
+    margin: 2vh 2vh 2vh 6vh;
+    font-size: 46px;
+}
+
+.edu-cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5vh;
+}
+
+.edu-cards div {
+    background: linear-gradient(135deg, #0D0D0D, #469FFF, #28DEFF);
+    margin: 10px;
+    width: 50vh;
+    height: 50vh;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 5vh;
+    line-height: 1.5;
+    color: white;
+}
+
+/* Skills */
+#skills{
+    min-height: 100vh;
+    padding: 4vh;
+}
+.skillscard{
+    display: flex;
+    justify-content: center;
+    height: 60vh;
+
+}
+.skillscard div:nth-child(even){
+    transform: translateY(6vh);
+}
+.skillscard div{
+    background-color: red;
+    width: 40vh;
+    height: 50vh;
+    /* padding: 20vh; */
+    margin: 2vh;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.txt2{
+    margin: 2vh 2vh 2vh 6vh;
+    font-size: 46px;
+}
+.box-txt{
+    display: none;
+}
+.box1-txt.display{
+    display: block;
+}
+.box2-txt.display{
+    display: block;
+}
+.box3-txt.display{
+    display: block;
+}
+.box4-txt.display{
+    display: block;
+}
 
 @media (max-width : 800px) {
-    #lines3{
+    #lines3 {
         display: block;
     }
-    header h4{
+
+    header h4 {
         display: none;
     }
-    header{
+
+    header {
         margin: 2vh 5vh 2vh 5vh;
+    }
+
+    #contact {
+        display: none;
     }
 }
