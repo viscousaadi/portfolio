@@ -9,7 +9,7 @@ body {
     background: linear-gradient(145deg, #000000 11%, #0f172a 50%, #1d4ed8 89%);
     background-repeat: no-repeat;
     min-height: 100vh;
-
+    /* width: 100vw; */
     color: white;
     font-family: 'Josefin Sans', sans-serif;
     font-weight: 400;
@@ -63,7 +63,7 @@ header a {
     /* background-color: #7c5cff; */
     font-size: 16px;
     padding: 6px;
-    border: 1px solid #7c5cff;
+    border: 2px solid #7c5cff;
     border-radius: 20px;
 }
 
@@ -118,7 +118,7 @@ header h4:hover {
     width: 30vw;
     height: 60vh;
     border-radius: 14px;
-    padding: 8px;
+    padding: 2vh;
     margin: 6vh 10vh 6vh 10vh;
     display: flex;
     flex-direction: column;
@@ -174,15 +174,22 @@ header h4:hover {
     transform: translateY(6vh);
 }
 .skillscard div{
-    background-color: red;
+    background: linear-gradient(135deg,#ECECEB,#FFFFFF);
+    /* background-color: red; */
+    color: black;
     width: 40vh;
     height: 50vh;
     /* padding: 20vh; */
+    
     margin: 2vh;
+    margin-top: 8vh;
     border-radius: 5px;
     display: flex;
     align-items: center;
     justify-content: center;
+}
+.skillscard div:hover{
+    box-shadow: 5px 5px 5px 1px darkblue;
 }
 .txt2{
     margin: 2vh 2vh 2vh 6vh;
@@ -190,18 +197,39 @@ header h4:hover {
 }
 .box-txt{
     display: none;
+    padding: 2vh;
+
 }
-.box1-txt.display{
+#box1-txt.display{
+    display:block;
+    
+}
+#box2-txt.display{
     display: block;
 }
-.box2-txt.display{
+#box3-txt.display{
     display: block;
 }
-.box3-txt.display{
+#box4-txt.display{
     display: block;
 }
-.box4-txt.display{
-    display: block;
+#skillmaintext1.display{
+    display: none;
+}
+#skillmaintext2.display{
+    display: none;
+}
+#skillmaintext3.display{
+    display: none;
+}
+#skillmaintext4.display{
+    display: none;
+}
+
+/* Aim */
+.aim{
+    min-height: 100vh;
+    
 }
 
 @media (max-width : 800px) {
@@ -219,5 +247,22 @@ header h4:hover {
 
     #contact {
         display: none;
+    }
+    .edu-cards{
+        flex-direction: column;
+    }
+    .edu-cards div{
+        font-size: 2vh;
+        padding: 1vh;
+        width: 35vw;
+        height: 35vw;
+    }
+    
+    .top{
+        flex-direction: column;
+    }
+    .rightprofile{
+        width: 70vw;
+        margin-left: 4vh;
     }
 }
